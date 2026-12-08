@@ -37,22 +37,22 @@ x install hl
 
 ## 流行度
 
-- **Star**: 3,346 · **Fork**: 88 · **开放 issue**: 245 · **贡献者**: 13
+- **Star**: 3,347 · **Fork**: 83 · **开放 issue**: 279 · **贡献者**: 13
 
 ## 累计统计
 
-- **发布数**: 129 · **已合并 PR**: 1671 · **开放 PR**: 21 · **已关闭 issue**: 56 · **开放 issue**: 189 · **提交数**: 1809
+- **发布数**: 129 · **已合并 PR**: 1714 · **开放 PR**: 17 · **已关闭 issue**: 58 · **开放 issue**: 221 · **提交数**: 1809
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 191 | 17 | 2 | 164 | 0 |
-| last60d | 2026-10-07 | 2 | 267 | 19 | 6 | 181 | 32 |
-| 90d | 2026-09-07 | 2 | 290 | 19 | 6 | 181 | 58 |
-| last180d | 2026-06-09 | 3 | 379 | 19 | 9 | 182 | 145 |
-| 360d | 2025-12-11 | 16 | 623 | 20 | 18 | 185 | 416 |
-| last720d | 2024-12-16 | 29 | 1132 | 20 | 35 | 188 | 948 |
+| 30d | 2026-11-08 | 0 | 234 | 13 | 4 | 196 | 0 |
+| last60d | 2026-10-09 | 2 | 308 | 15 | 8 | 213 | 26 |
+| 90d | 2026-09-09 | 2 | 333 | 15 | 8 | 213 | 50 |
+| last180d | 2026-06-11 | 3 | 421 | 15 | 10 | 214 | 135 |
+| 360d | 2025-12-13 | 15 | 663 | 16 | 20 | 217 | 389 |
+| last720d | 2024-12-18 | 28 | 1163 | 16 | 36 | 220 | 932 |
 
 ## Release 资产
 
@@ -68,6 +68,15 @@ x install hl
 | [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.5/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
 | [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.5/hl-windows.zip) | 3.0 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/hl) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.36.3` | ⚠️ outdated |
+| Homebrew | `0.36.5` | ✅ latest |
+
 ## 改进这些数据
 
 hl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +86,4 @@ hl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:52:26Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:09:22Z._
