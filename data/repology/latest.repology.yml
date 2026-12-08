@@ -126,17 +126,6 @@
   summary: A fast and powerful log viewer and processor (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: parabola
-  subrepo: extra
-  srcname: hl
-  binname: hl
-  visiblename: hl
-  version: 0.36.3
-  origversion: 0.36.3-1
-  status: outdated
-  summary: A fast and powerful log viewer and processor
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: hl
