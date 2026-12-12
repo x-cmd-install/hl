@@ -37,22 +37,22 @@ Total: **49,201** lines of code across **308** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,354 · **Forks**: 84 · **Open issues**: 315 · **Contributors**: 13
+- **Stars**: 3,355 · **Forks**: 83 · **Open issues**: 340 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 1745 · **Open PRs**: 24 · **Closed issues**: 58 · **Open issues**: 257 · **Commits**: 1809
+- **Releases**: 129 · **Merged PRs**: 1777 · **Open PRs**: 18 · **Closed issues**: 58 · **Open issues**: 282 · **Commits**: 1809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 261 | 20 | 4 | 232 | 0 |
-| last60d | 2026-10-12 | 2 | 335 | 22 | 8 | 249 | 26 |
-| 90d | 2026-09-12 | 2 | 359 | 22 | 8 | 249 | 50 |
-| last180d | 2026-06-14 | 2 | 446 | 22 | 10 | 250 | 135 |
-| 360d | 2025-12-16 | 14 | 676 | 23 | 20 | 253 | 389 |
-| last720d | 2024-12-21 | 28 | 1184 | 23 | 36 | 255 | 918 |
+| 30d | 2026-11-12 | 0 | 293 | 14 | 4 | 255 | 0 |
+| last60d | 2026-10-13 | 2 | 367 | 16 | 8 | 274 | 26 |
+| 90d | 2026-09-13 | 2 | 391 | 16 | 8 | 274 | 50 |
+| last180d | 2026-06-15 | 2 | 477 | 16 | 10 | 275 | 135 |
+| 360d | 2025-12-17 | 14 | 708 | 17 | 19 | 278 | 389 |
+| last720d | 2024-12-22 | 27 | 1216 | 17 | 36 | 280 | 915 |
 
 ## Release assets
 
@@ -68,6 +68,15 @@ Total: **49,201** lines of code across **308** files in the top 5 languages.
 | [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.5/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
 | [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.5/hl-windows.zip) | 3.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/hl). **5** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.36.3` | ⚠️ outdated |
+| Homebrew | `0.36.5` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for hl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +86,4 @@ Install metadata for hl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:32:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:04:23Z._
