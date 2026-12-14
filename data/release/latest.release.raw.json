@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3357713,
       "digest": "sha256:a16065b4e511b4d0002bac6f6b9bd599fdbff913f05d23fbb44a4a549bf9bfbf",
-      "download_count": 4,
+      "download_count": 31,
       "created_at": "2026-12-13T13:07:48Z",
       "updated_at": "2026-12-13T13:07:49Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-gnu.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3348195,
       "digest": "sha256:4f7fbe1cc1d5387f48fe4dea038850522171a04173eae39b8efd324d4ccc94bf",
-      "download_count": 9,
+      "download_count": 28,
       "created_at": "2026-12-13T13:07:49Z",
       "updated_at": "2026-12-13T13:07:50Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3546709,
       "digest": "sha256:027e68de29d7c594e6b7b321bc3f9212a106f91b5a62f445d2f0bba5c249b916",
-      "download_count": 4,
+      "download_count": 45,
       "created_at": "2026-12-13T13:07:50Z",
       "updated_at": "2026-12-13T13:07:51Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3621233,
       "digest": "sha256:5112e9d8d2e2cf28fbef812fe284f3774f01446ce5b8e602e2dc9f35a3af8de6",
-      "download_count": 10,
+      "download_count": 58,
       "created_at": "2026-12-13T13:07:51Z",
       "updated_at": "2026-12-13T13:07:52Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3027082,
       "digest": "sha256:48ad9a0dbc2c75fdd57869f6f0324a24d4aac761d3ef35cca5af9555937d44b3",
-      "download_count": 11,
+      "download_count": 36,
       "created_at": "2026-12-13T13:07:52Z",
       "updated_at": "2026-12-13T13:07:53Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3361009,
       "digest": "sha256:ef70fe27a584a955c39adae2349fc411c891f3c95513b6060d4304a30b924460",
-      "download_count": 8,
+      "download_count": 25,
       "created_at": "2026-12-13T13:07:53Z",
       "updated_at": "2026-12-13T13:07:54Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6389498,
       "digest": "sha256:427f69f33a9f3e877f73a70c48818e285ab220659ff38aef43b2465674151a9f",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-13T13:07:54Z",
       "updated_at": "2026-12-13T13:07:55Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2976076,
       "digest": "sha256:64f3ee8d78bbb90caae7090479cdb2c8993ae584b0dcce1876c8403c7309243c",
-      "download_count": 4,
+      "download_count": 17,
       "created_at": "2026-12-13T13:07:55Z",
       "updated_at": "2026-12-13T13:07:56Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-windows-arm64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3204567,
       "digest": "sha256:abe18fff594ac13d2bed4e3508dd4ee1b38d876c3fefb9dbf26d4c163c6aa1ca",
-      "download_count": 4,
+      "download_count": 58,
       "created_at": "2026-12-13T13:07:56Z",
       "updated_at": "2026-12-13T13:07:56Z",
       "browser_download_url": "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-windows.zip"
