@@ -14,13 +14,13 @@ x install hl
 
 ## 代码洞察
 
-合计: **60,923** 行代码（覆盖前 5 种语言、共 **330** 个文件）。
+合计: **63,794** 行代码（覆盖前 5 种语言、共 **336** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 42,301 | 2,017 | 6,677 | 188 |
-| Python | 11,365 | 612 | 1,696 | 52 |
-| Toml | 2,314 | 479 | 576 | 73 |
+| Rust | 42,922 | 2,029 | 6,724 | 189 |
+| Python | 13,573 | 657 | 1,929 | 57 |
+| Toml | 2,356 | 481 | 591 | 73 |
 | Svg | 2,056 | 2 | 0 | 5 |
 | Json | 1,468 | 0 | 1 | 12 |
 
@@ -31,42 +31,42 @@ x install hl
 
 ## 发布
 
-- **最新版本**: `v0.36.7` (2026-12-13)
-- **最近提交**: 2026-12-13
+- **最新版本**: `v0.36.8` (2026-12-15)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 3,356 · **Fork**: 84 · **开放 issue**: 361 · **贡献者**: 12
+- **Star**: 3,358 · **Fork**: 86 · **开放 issue**: 368 · **贡献者**: 12
 
 ## 累计统计
 
-- **发布数**: 130 · **已合并 PR**: 1835 · **开放 PR**: 25 · **已关闭 issue**: 143 · **开放 issue**: 218 · **提交数**: 1987
+- **发布数**: 131 · **已合并 PR**: 1867 · **开放 PR**: 29 · **已关闭 issue**: 163 · **开放 issue**: 205 · **提交数**: 2018
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 341 | 21 | 89 | 184 | 124 |
-| last60d | 2026-10-15 | 3 | 425 | 23 | 93 | 210 | 167 |
-| 90d | 2026-09-15 | 3 | 444 | 23 | 93 | 210 | 203 |
-| last180d | 2026-06-17 | 3 | 535 | 23 | 95 | 211 | 290 |
-| 360d | 2025-12-19 | 15 | 764 | 24 | 104 | 214 | 545 |
-| last720d | 2024-12-24 | 28 | 1267 | 24 | 121 | 216 | 1089 |
+| 30d | 2026-11-15 | 2 | 363 | 25 | 109 | 160 | 154 |
+| last60d | 2026-10-16 | 4 | 455 | 27 | 113 | 197 | 197 |
+| 90d | 2026-09-16 | 4 | 476 | 27 | 113 | 197 | 233 |
+| last180d | 2026-06-18 | 4 | 567 | 27 | 115 | 198 | 320 |
+| 360d | 2025-12-20 | 16 | 796 | 28 | 124 | 201 | 575 |
+| last720d | 2024-12-25 | 29 | 1298 | 28 | 141 | 203 | 1117 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [hl-linux-arm64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-gnu.tar.gz) | 3.2 MiB | `native/linux/arm64/glibc` |
-| [hl-linux-arm64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-musl.tar.gz) | 3.2 MiB | `native/linux/arm64/musl` |
-| [hl-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
-| [hl-linux-x86_64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-musl.tar.gz) | 3.5 MiB | `native/linux/x64/musl` |
-| [hl-macos-arm64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
-| [hl-macos-x86_64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-x86_64.tar.gz) | 3.2 MiB | `native/darwin/x64` |
-| [hl-macos.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
-| [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-windows.zip) | 3.1 MiB | `native/win/x64` |
+| [hl-linux-arm64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-arm64-gnu.tar.gz) | 3.2 MiB | `native/linux/arm64/glibc` |
+| [hl-linux-arm64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-arm64-musl.tar.gz) | 3.2 MiB | `native/linux/arm64/musl` |
+| [hl-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-x86_64-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
+| [hl-linux-x86_64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-x86_64-musl.tar.gz) | 3.5 MiB | `native/linux/x64/musl` |
+| [hl-macos-arm64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos-arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
+| [hl-macos-x86_64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos-x86_64.tar.gz) | 3.2 MiB | `native/darwin/x64` |
+| [hl-macos.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos.tar.gz) | 6.1 MiB | `native/darwin/x64` |
+| [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
+| [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows.zip) | 3.1 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ hl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:46:02Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:40:46Z._

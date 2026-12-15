@@ -14,13 +14,13 @@ x install hl
 
 ## Code insight
 
-Total: **60,923** lines of code across **330** files in the top 5 languages.
+Total: **63,794** lines of code across **336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 42,301 | 2,017 | 6,677 | 188 |
-| Python | 11,365 | 612 | 1,696 | 52 |
-| Toml | 2,314 | 479 | 576 | 73 |
+| Rust | 42,922 | 2,029 | 6,724 | 189 |
+| Python | 13,573 | 657 | 1,929 | 57 |
+| Toml | 2,356 | 481 | 591 | 73 |
 | Svg | 2,056 | 2 | 0 | 5 |
 | Json | 1,468 | 0 | 1 | 12 |
 
@@ -31,42 +31,42 @@ Total: **60,923** lines of code across **330** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.36.7` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Latest**: `v0.36.8` (2026-12-15)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 3,356 · **Forks**: 84 · **Open issues**: 361 · **Contributors**: 12
+- **Stars**: 3,358 · **Forks**: 86 · **Open issues**: 368 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 1835 · **Open PRs**: 25 · **Closed issues**: 143 · **Open issues**: 218 · **Commits**: 1987
+- **Releases**: 131 · **Merged PRs**: 1867 · **Open PRs**: 29 · **Closed issues**: 163 · **Open issues**: 205 · **Commits**: 2018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 341 | 21 | 89 | 184 | 124 |
-| last60d | 2026-10-15 | 3 | 425 | 23 | 93 | 210 | 167 |
-| 90d | 2026-09-15 | 3 | 444 | 23 | 93 | 210 | 203 |
-| last180d | 2026-06-17 | 3 | 535 | 23 | 95 | 211 | 290 |
-| 360d | 2025-12-19 | 15 | 764 | 24 | 104 | 214 | 545 |
-| last720d | 2024-12-24 | 28 | 1267 | 24 | 121 | 216 | 1089 |
+| 30d | 2026-11-15 | 2 | 363 | 25 | 109 | 160 | 154 |
+| last60d | 2026-10-16 | 4 | 455 | 27 | 113 | 197 | 197 |
+| 90d | 2026-09-16 | 4 | 476 | 27 | 113 | 197 | 233 |
+| last180d | 2026-06-18 | 4 | 567 | 27 | 115 | 198 | 320 |
+| 360d | 2025-12-20 | 16 | 796 | 28 | 124 | 201 | 575 |
+| last720d | 2024-12-25 | 29 | 1298 | 28 | 141 | 203 | 1117 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [hl-linux-arm64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-gnu.tar.gz) | 3.2 MiB | `native/linux/arm64/glibc` |
-| [hl-linux-arm64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-musl.tar.gz) | 3.2 MiB | `native/linux/arm64/musl` |
-| [hl-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
-| [hl-linux-x86_64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-musl.tar.gz) | 3.5 MiB | `native/linux/x64/musl` |
-| [hl-macos-arm64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
-| [hl-macos-x86_64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-x86_64.tar.gz) | 3.2 MiB | `native/darwin/x64` |
-| [hl-macos.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
-| [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.7/hl-windows.zip) | 3.1 MiB | `native/win/x64` |
+| [hl-linux-arm64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-arm64-gnu.tar.gz) | 3.2 MiB | `native/linux/arm64/glibc` |
+| [hl-linux-arm64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-arm64-musl.tar.gz) | 3.2 MiB | `native/linux/arm64/musl` |
+| [hl-linux-x86_64-gnu.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-x86_64-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
+| [hl-linux-x86_64-musl.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-x86_64-musl.tar.gz) | 3.5 MiB | `native/linux/x64/musl` |
+| [hl-macos-arm64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos-arm64.tar.gz) | 2.9 MiB | `native/darwin/arm64` |
+| [hl-macos-x86_64.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos-x86_64.tar.gz) | 3.2 MiB | `native/darwin/x64` |
+| [hl-macos.tar.gz](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos.tar.gz) | 6.1 MiB | `native/darwin/x64` |
+| [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
+| [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows.zip) | 3.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for hl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:46:01Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:40:45Z._
