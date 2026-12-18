@@ -32,27 +32,27 @@ Total: **63,794** lines of code across **336** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.36.8` (2026-12-15)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 3,359 · **Forks**: 86 · **Open issues**: 369 · **Contributors**: 12
+- **Stars**: 3,360 · **Forks**: 86 · **Open issues**: 375 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 131 · **Merged PRs**: 1877 · **Open PRs**: 24 · **Closed issues**: 163 · **Open issues**: 206 · **Commits**: 2018
+- **Releases**: 131 · **Merged PRs**: 1893 · **Open PRs**: 25 · **Closed issues**: 165 · **Open issues**: 210 · **Commits**: 2019
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 368 | 20 | 109 | 160 | 154 |
-| last60d | 2026-10-17 | 4 | 465 | 22 | 113 | 198 | 197 |
-| 90d | 2026-09-17 | 4 | 486 | 22 | 113 | 198 | 233 |
-| last180d | 2026-06-19 | 4 | 572 | 22 | 115 | 199 | 320 |
-| 360d | 2025-12-21 | 16 | 806 | 23 | 124 | 202 | 575 |
-| last720d | 2024-12-26 | 29 | 1308 | 23 | 141 | 204 | 1116 |
+| 30d | 2026-11-18 | 2 | 384 | 20 | 111 | 162 | 155 |
+| last60d | 2026-10-19 | 4 | 471 | 23 | 114 | 201 | 198 |
+| 90d | 2026-09-19 | 4 | 500 | 23 | 115 | 202 | 234 |
+| last180d | 2026-06-21 | 4 | 588 | 23 | 117 | 203 | 321 |
+| 360d | 2025-12-23 | 16 | 820 | 24 | 126 | 206 | 576 |
+| last720d | 2024-12-28 | 29 | 1316 | 24 | 143 | 208 | 1113 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for hl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:09:12Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:42:39Z._
