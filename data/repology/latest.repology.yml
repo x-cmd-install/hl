@@ -42,7 +42,7 @@
   binname: hl
   visiblename: sysutils/hl
   version: 0.36.1
-  origversion: 0.36.1_4
+  origversion: 0.36.1_5
   status: outdated
   summary: JSON and logfmt viewer/processor
   maintainers:
@@ -52,7 +52,7 @@
 - repo: homebrew
   srcname: hl
   visiblename: hl
-  version: 0.36.5
+  version: 0.36.8
   origversion: null
   status: newest
   summary: Fast and powerful log viewer and processor
@@ -100,8 +100,8 @@
   srcname: mingw-w64-hl
   binname: mingw-w64-clang-x86_64-hl
   visiblename: mingw-w64-clang-x86_64-hl
-  version: 0.36.5
-  origversion: 0.36.5-3
+  version: 0.36.8
+  origversion: 0.36.8-1
   status: newest
   summary: A fast and powerful log viewer and processor (mingw-w64)
   licenses:
@@ -110,8 +110,8 @@
   srcname: mingw-w64-hl
   binname: mingw-w64-clang-aarch64-hl
   visiblename: mingw-w64-clang-aarch64-hl
-  version: 0.36.5
-  origversion: 0.36.5-3
+  version: 0.36.8
+  origversion: 0.36.8-1
   status: newest
   summary: A fast and powerful log viewer and processor (mingw-w64)
   licenses:
@@ -120,8 +120,8 @@
   srcname: mingw-w64-hl
   binname: mingw-w64-ucrt-x86_64-hl
   visiblename: mingw-w64-ucrt-x86_64-hl
-  version: 0.36.5
-  origversion: 0.36.5-3
+  version: 0.36.8
+  origversion: 0.36.8-1
   status: newest
   summary: A fast and powerful log viewer and processor (mingw-w64)
   licenses:
@@ -130,7 +130,7 @@
   subrepo: main
   binname: hl
   visiblename: hl
-  version: 0.36.5
+  version: 0.36.8
   origversion: null
   status: newest
   licenses:
