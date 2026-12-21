@@ -37,22 +37,22 @@ Total: **63,794** lines of code across **336** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,362 · **Forks**: 87 · **Open issues**: 403 · **Contributors**: 12
+- **Stars**: 3,366 · **Forks**: 88 · **Open issues**: 403 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 131 · **Merged PRs**: 1919 · **Open PRs**: 25 · **Closed issues**: 169 · **Open issues**: 234 · **Commits**: 2024
+- **Releases**: 131 · **Merged PRs**: 1920 · **Open PRs**: 24 · **Closed issues**: 169 · **Open issues**: 234 · **Commits**: 2024
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 404 | 20 | 114 | 186 | 156 |
-| last60d | 2026-10-21 | 3 | 475 | 23 | 115 | 224 | 178 |
-| 90d | 2026-09-21 | 4 | 521 | 23 | 119 | 226 | 232 |
-| last180d | 2026-06-23 | 4 | 612 | 23 | 121 | 227 | 319 |
-| 360d | 2025-12-25 | 16 | 843 | 24 | 130 | 230 | 568 |
-| last720d | 2024-12-30 | 28 | 1336 | 24 | 147 | 232 | 1111 |
+| 30d | 2026-11-21 | 2 | 405 | 19 | 114 | 186 | 156 |
+| last60d | 2026-10-22 | 2 | 472 | 22 | 115 | 224 | 178 |
+| 90d | 2026-09-22 | 4 | 522 | 22 | 119 | 226 | 232 |
+| last180d | 2026-06-24 | 4 | 612 | 22 | 121 | 227 | 319 |
+| 360d | 2025-12-26 | 16 | 837 | 23 | 130 | 230 | 568 |
+| last720d | 2024-12-31 | 28 | 1336 | 23 | 147 | 232 | 1108 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for hl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:20:47Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:03:16Z._
