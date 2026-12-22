@@ -37,22 +37,22 @@ x install hl
 
 ## 流行度
 
-- **Star**: 3,366 · **Fork**: 88 · **开放 issue**: 403 · **贡献者**: 12
+- **Star**: 3,371 · **Fork**: 84 · **开放 issue**: 430 · **贡献者**: 12
 
 ## 累计统计
 
-- **发布数**: 131 · **已合并 PR**: 1920 · **开放 PR**: 24 · **已关闭 issue**: 169 · **开放 issue**: 234 · **提交数**: 2024
+- **发布数**: 131 · **已合并 PR**: 1942 · **开放 PR**: 27 · **已关闭 issue**: 171 · **开放 issue**: 259 · **提交数**: 2024
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 405 | 19 | 114 | 186 | 156 |
-| last60d | 2026-10-22 | 2 | 472 | 22 | 115 | 224 | 178 |
-| 90d | 2026-09-22 | 4 | 522 | 22 | 119 | 226 | 232 |
-| last180d | 2026-06-24 | 4 | 612 | 22 | 121 | 227 | 319 |
-| 360d | 2025-12-26 | 16 | 837 | 23 | 130 | 230 | 568 |
-| last720d | 2024-12-31 | 28 | 1336 | 23 | 147 | 232 | 1108 |
+| 30d | 2026-11-22 | 2 | 427 | 21 | 116 | 211 | 156 |
+| last60d | 2026-10-23 | 2 | 486 | 24 | 117 | 247 | 178 |
+| 90d | 2026-09-23 | 4 | 544 | 25 | 121 | 251 | 232 |
+| last180d | 2026-06-25 | 4 | 634 | 25 | 123 | 252 | 319 |
+| 360d | 2025-12-27 | 16 | 859 | 26 | 132 | 255 | 568 |
+| last720d | 2025-01-01 | 28 | 1355 | 26 | 149 | 257 | 1107 |
 
 ## Release 资产
 
@@ -68,6 +68,15 @@ x install hl
 | [hl-windows-arm64.zip](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
 | [hl-windows.zip](https://github.com/pamburus/hl/releases/download/v0.36.8/hl-windows.zip) | 3.1 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/hl) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.36.3` | ⚠️ outdated |
+| Homebrew | `0.36.8` | ✅ latest |
+
 ## 改进这些数据
 
 hl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +86,4 @@ hl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:03:17Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:56:25Z._
