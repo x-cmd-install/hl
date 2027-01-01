@@ -14,15 +14,15 @@ x install hl
 
 ## Code insight
 
-Total: **72,847** lines of code across **366** files in the top 5 languages.
+Total: **73,563** lines of code across **366** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 42,922 | 2,029 | 6,724 | 189 |
-| Python | 20,817 | 1,003 | 3,070 | 75 |
+| Python | 21,395 | 1,052 | 3,130 | 75 |
 | Svg | 2,880 | 2 | 0 | 9 |
 | Toml | 2,489 | 488 | 617 | 78 |
-| Json | 1,682 | 0 | 1 | 15 |
+| Json | 1,685 | 0 | 1 | 15 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **72,847** lines of code across **366** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.36.8` (2026-12-15)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 3,384 · **Forks**: 96 · **Open issues**: 502 · **Contributors**: 12
+- **Stars**: 3,386 · **Forks**: 96 · **Open issues**: 503 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 131 · **Merged PRs**: 2163 · **Open PRs**: 20 · **Closed issues**: 176 · **Open issues**: 326 · **Commits**: 2057
+- **Releases**: 131 · **Merged PRs**: 2177 · **Open PRs**: 22 · **Closed issues**: 176 · **Open issues**: 327 · **Commits**: 2060
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 555 | 11 | 113 | 194 | 188 |
-| last60d | 2026-11-01 | 2 | 688 | 17 | 122 | 301 | 207 |
-| 90d | 2026-10-02 | 4 | 759 | 19 | 126 | 318 | 261 |
-| last180d | 2026-07-04 | 4 | 849 | 19 | 128 | 319 | 347 |
-| 360d | 2026-01-05 | 14 | 1054 | 19 | 136 | 322 | 564 |
-| last720d | 2025-01-10 | 27 | 1554 | 19 | 152 | 324 | 1115 |
+| 30d | 2026-12-02 | 2 | 561 | 11 | 113 | 181 | 191 |
+| last60d | 2026-11-02 | 2 | 699 | 19 | 122 | 302 | 210 |
+| 90d | 2026-10-03 | 4 | 773 | 21 | 126 | 319 | 264 |
+| last180d | 2026-07-05 | 4 | 863 | 21 | 128 | 320 | 350 |
+| 360d | 2026-01-06 | 13 | 1065 | 21 | 136 | 323 | 567 |
+| last720d | 2025-01-11 | 27 | 1567 | 21 | 152 | 325 | 1115 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for hl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:54:09Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:18:03Z._
